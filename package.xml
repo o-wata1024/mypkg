@@ -13,8 +13,10 @@
   <test_depend>python3-pytest</test_depend>
 
   <exec_depend>launch_ros</exec_depend>
-
-  <export>
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>person_msgs</exec_depend>
+  
+ <export>
     <build_type>ament_python</build_type>
   </export>
 </package>
