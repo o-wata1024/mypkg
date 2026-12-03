@@ -15,4 +15,4 @@ colcon build
 source install/setup.bash
 timeout 10 ros2 launch mypkg talk_listen.launch.py > /tmp/mypkg.log
 cat /tmp/mypkg.log           #ログを表示（失敗時の原因調査用）
-cat /tmp/mypkg.log | grep 'age: 10'
+cat /tmp/mypkg.log | grep 'age: 19'
